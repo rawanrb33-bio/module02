@@ -1,0 +1,54 @@
+QUESTION 1
+
+In the fraction 3/5:
+- What is the numerator?
+- What is the denominator?
+
+AI's Answer: Numerator = 3, Denominator = 5
+Check: Correct ✅
+
+QUESTION 2 
+
+Draw a rectangle divided into 4 equal parts.
+Colour 3 of those parts.
+
+What fraction did you colour?
+
+AI's Answer: 3/4
+Check: Correct ✅
+
+QUESTION 3 
+
+A pizza is divided into 8 equal slices.
+Tom eats 3 slices.
+
+What fraction of the pizza did Tom eat?
+
+AI's Answer: 3/8
+Check: Correct ✅
+
+QUESTION 4 
+
+Which fraction is bigger?
+
+        1/2     or     1/4
+
+Circle your answer and explain why.
+
+AI's Answer: 1/2 is bigger than 1/4, because half is bigger than one quarter.
+Check: Correct ✅
+
+QUESTION 5 
+
+Which fraction is bigger?
+
+        2/3     or     3/5
+
+Try to make the denominators the same
+to help you compare them.
+
+AI's Answer: 2/3 is bigger than 3/5.
+             2/3 = 10/15
+             3/5 = 9/15
+             10/15 > 9/15
+Check: Correct ✅

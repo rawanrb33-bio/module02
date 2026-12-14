@@ -1,0 +1,62 @@
+FRACTIONS
+
+WHAT IS A FRACTION?
+
+A fraction shows us a part of a whole.
+
+For example: 3/4 means we have 3 parts out of 4
+equal parts.
+
+Every fraction has two numbers:
+
+       3  ← NUMERATOR: How many parts we have.
+       -
+       4  ← DENOMINATOR: How many equal parts
+           the whole is divided into.
+
+HOW DO WE COMPARE FRACTIONS?
+
+To compare fractions, we want to find out which
+one is bigger or smaller.
+
+Remember:
+- A bigger denominator means smaller pieces
+  (when the wholes are the same size).
+- A bigger numerator means more pieces
+  (when the denominators are the same).
+
+AN EVERYDAY EXAMPLE
+
+Imagine two pizzas of exactly the same size!
+
+🍕 Pizza A is divided into 3 equal slices.
+You eat 2 slices: that is 2/3.
+
+🍕 Pizza B is divided into 5 equal slices.
+You eat 3 slices: that is 3/5.
+
+Which is more?
+
+Let's make the pieces the same size:
+
+2/3 = 10/15
+3/5 =  9/15
+
+10/15 is bigger than 9/15.
+
+So, 2/3 is BIGGER than 3/5!
+
+REMEMBER
+
+- The numerator is the TOP number.
+- The denominator is the BOTTOM number.
+- A fraction represents equal parts of a whole.
+- Always compare fractions using the same-sized whole.
+- Fractions can be equal, bigger or smaller:
+  = means equal
+  > means bigger than
+  < means smaller than
+
+YOU CAN DO IT! 🌟
+Take your time, think carefully, and try one step
+at a time. Mistakes help you learn!
